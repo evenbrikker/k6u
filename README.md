@@ -11,7 +11,7 @@ Authors: Brikker, Härm, Penu
 - Fully 3D print the airframe.
 
 ## Hardware links:
-- Camera: https://shorturl.at/O0Ltt
+- Camera: [link](https://shorturl.at/O0Ltt)
 - VTX: Cheaper: [link](https://shorturl.at/TZJt0) or More expensive: Speedybee [link](https://shorturl.at/u3xX9)
 - GPS: [link](https://shorturl.at/Zt9na)
 - ELRS: SpeedyBee Nano 2.4GHz ELRS Receiver SX1281
